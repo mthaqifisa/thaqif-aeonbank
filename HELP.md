@@ -21,7 +21,7 @@ Book should have a unique id, an ISBN number, a title, and an author
 
 # Requirements
 1. Use a programming language and framework of your choice to create the project. 
-   1. Use of Java 17 and Spring Boot framework is an added bonus
+   1. Use of Java 25 LTS and Spring Boot framework is an added bonus
 2. Use a package manager to manage project dependencies.
 3. Implement proper data validation and error handling.
 4. Use a database to store borrower and book data.
