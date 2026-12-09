@@ -1,5 +1,5 @@
-# Use an official OpenJDK runtime as a parent image
-FROM openjdk:17
+# Use the Eclipse Temurin Java 25 runtime
+FROM eclipse-temurin:25-jre
 
 # Set the working directory in the container
 WORKDIR /app
